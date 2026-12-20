@@ -3,6 +3,7 @@
 To generate and plot standard discrete-time signals using MATLAB.
 # APPARATUS REQUIRED:
 •	Computer / Laptop
+
 •	MATLAB software
 # THEORY:
 Discrete-time signals are signals defined only at integer values of time (n).
@@ -44,6 +45,7 @@ x(n)=a^n sin⁡(ωn)
 6.	Stop the program
 
 # MATLAB CODE:
+```
 % GENERATION OF STANDARD DISCRETE-TIME SIGNALS
 
 clc;
@@ -102,17 +104,11 @@ stem(n1, x6, 'filled');
 title('Damped Sinusoidal Signal');
 xlabel('n'); ylabel('Amplitude');
 grid on;
-
-
-
+```
 # OUTPUT GRAPH:
-![WhatsApp Image 2026-03-31 at 21 17 11](https://github.com/user-attachments/assets/77ebd6c2-1a8b-4980-8c50-f26aec4b8615)
-![WhatsApp Image 2026-03-31 at 21 17 58](https://github.com/user-attachments/assets/7e5a1e7d-8e01-4cf1-9a27-62929688e202)
-![WhatsApp Image 2026-03-31 at 21 47 16](https://github.com/user-attachments/assets/ff317458-171b-477a-8b04-0eee574c4fb2)
-![WhatsApp Image 2026-03-31 at 21 47 45](https://github.com/user-attachments/assets/65cb9331-4bde-4ccd-ad8d-4c3cd2475d08)
-
-
-
+<img width="650" height="705" alt="image" src="https://github.com/user-attachments/assets/4d9b0452-af65-455b-ad7f-20ca35e5600a" />
+<img width="661" height="721" alt="image" src="https://github.com/user-attachments/assets/bc46e8ac-b8e4-41f5-9d52-a7a6728e4299" />
+<img width="631" height="708" alt="image" src="https://github.com/user-attachments/assets/0ec74ae8-a7d2-4683-b2e6-0b7075608db4" />
 
 # Result :
 Thus, standard discrete-time signals were successfully generated and plotted using MATLAB.
