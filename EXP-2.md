@@ -28,11 +28,41 @@ Where:
 	7)Stop the program
 
 # MATLAB CODE :
+```
+% Computation of DFT of a Discrete-Time Signal
 
+clc;
+clear;
+close all;
+
+% Input discrete-time signal
+x = [1 1 1 1];
+
+% Length of the signal
+N = length(x);
+
+% Compute DFT using FFT
+X = fft(x);
+
+% Display DFT values
+disp('DFT of the given signal is:');
+disp(X);
+
+% Frequency index
+k = 0:N-1;
+
+% Plot magnitude spectrum
+figure;
+stem(k, abs(X), 'filled');
+xlabel('Frequency index k');
+ylabel('|X(k)|');
+title('Magnitude Spectrum of DFT');
+grid on;
+```
 # OUTPUT GRAPH :
+<img width="693" height="486" alt="image" src="https://github.com/user-attachments/assets/c6ed85dc-7833-4c1e-9ff0-6ff0f5c5010f" />
 
 # Result :
 Thus, the Discrete Fourier Transform of the given discrete-time signal was successfully computed and plotted using MATLAB.
-
 
 
