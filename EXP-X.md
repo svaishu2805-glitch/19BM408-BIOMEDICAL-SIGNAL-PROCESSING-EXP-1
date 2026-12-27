@@ -50,7 +50,8 @@ title('EEG Signal');
 grid on;
 ```
 # OUTPUT GRAPH :
-<img width="1222" height="822" alt="image" src="https://github.com/user-attachments/assets/f87633f7-2510-4962-9fe3-392355b36a03" />
+<img width="1490" height="1600" alt="bspexp11" src="https://github.com/user-attachments/assets/a097e940-e9d6-45b7-a7fa-8f24c82213aa" />
+
 
 # RESULT :
 The EEG signal was successfully analyzed and its waveform was visualized using MATLAB
