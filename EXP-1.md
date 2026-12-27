@@ -106,9 +106,7 @@ xlabel('n'); ylabel('Amplitude');
 grid on;
 ```
 # OUTPUT GRAPH:
-<img width="650" height="705" alt="image" src="https://github.com/user-attachments/assets/4d9b0452-af65-455b-ad7f-20ca35e5600a" />
-<img width="661" height="721" alt="image" src="https://github.com/user-attachments/assets/bc46e8ac-b8e4-41f5-9d52-a7a6728e4299" />
-<img width="631" height="708" alt="image" src="https://github.com/user-attachments/assets/0ec74ae8-a7d2-4683-b2e6-0b7075608db4" />
+<img width="859" height="1600" alt="bspexp 1" src="https://github.com/user-attachments/assets/186cb7eb-04f9-4f2f-be2a-baf5c4084f10" />
 
 # Result :
 Thus, standard discrete-time signals were successfully generated and plotted using MATLAB.
