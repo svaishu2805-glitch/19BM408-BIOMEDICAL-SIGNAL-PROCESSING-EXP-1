@@ -58,7 +58,8 @@ title('ECG Signal with QRS Detection');
 grid on;
 ```
 # OUTPUT GRAPH :
-<img width="1247" height="822" alt="image" src="https://github.com/user-attachments/assets/a9e1ba84-e0d3-49be-b45a-ff8c3b0871f5" />
+<img width="1342" height="1600" alt="bspexp13" src="https://github.com/user-attachments/assets/613ec485-62a1-41bd-9c98-1dcb09e3e87c" />
+
 
 # RESULT :
 The ECG signal was analyzed and QRS complexes were successfully detected using MATLAB.
