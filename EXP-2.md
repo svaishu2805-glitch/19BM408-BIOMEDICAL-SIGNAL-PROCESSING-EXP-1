@@ -60,7 +60,7 @@ title('Magnitude Spectrum of DFT');
 grid on;
 ```
 # OUTPUT GRAPH :
-<img width="693" height="486" alt="image" src="https://github.com/user-attachments/assets/c6ed85dc-7833-4c1e-9ff0-6ff0f5c5010f" />
+<img width="738" height="1600" alt="bspexp2" src="https://github.com/user-attachments/assets/b55e6869-b926-4285-9bfd-f097b09402f1" />
 
 # Result :
 Thus, the Discrete Fourier Transform of the given discrete-time signal was successfully computed and plotted using MATLAB.
