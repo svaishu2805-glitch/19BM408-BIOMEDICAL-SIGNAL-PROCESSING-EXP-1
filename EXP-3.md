@@ -80,7 +80,7 @@ title('Magnitude Spectrum using Radix-2 DIT FFT');
 grid on;
 ```
 # OUTPUT GRAPH :
-<img width="674" height="482" alt="image" src="https://github.com/user-attachments/assets/5261e0e8-2d7d-4ae7-86ba-bc22214208dd" />
+![Uploading bspexp3.jpeg…]()
 
 # RESULT:
 Thus, the Fast Fourier Transform of the given discrete-time signal was successfully computed using the Radix-2 Decimation-in-Time (DIT) FFT algorithm in MATLAB.
