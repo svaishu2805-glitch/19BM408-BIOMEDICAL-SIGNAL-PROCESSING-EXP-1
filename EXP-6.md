@@ -113,8 +113,7 @@ ylabel('Phase (radians)');
 title('Phase Response of Digital Chebyshev LPF');
 ```
 # OUTPUT GRAPH :
-<img width="705" height="479" alt="image" src="https://github.com/user-attachments/assets/a066e9bf-84ad-4fc1-93f0-5e8bd9760cd1" />
-<img width="716" height="483" alt="image" src="https://github.com/user-attachments/assets/284cab1f-e73b-4e7b-83b0-2bdaa29bf62a" />
+<img width="942" height="1524" alt="bspexp6" src="https://github.com/user-attachments/assets/59174ae6-66d0-4e7e-a94f-e3f92189c68d" />
 
 # RESULT:
 A digital Chebyshev low pass filter satisfying the given specifications was successfully designed using the bilinear transformation method and its frequency response was verified using MATLAB.
