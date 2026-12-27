@@ -111,9 +111,7 @@ ylabel('Phase (radians)');
 title('Phase Response of Digital Butterworth LPF');
 ```
 # OUTPUT GRAPH :
-<img width="722" height="488" alt="image" src="https://github.com/user-attachments/assets/0672d949-0728-457b-90c8-541ec5bd1aa4" />
-
-<img width="714" height="495" alt="image" src="https://github.com/user-attachments/assets/c56dacb6-9a04-4511-806b-ca1f66c148d7" />
+<img width="1600" height="738" alt="bspexp5" src="https://github.com/user-attachments/assets/fbb467b2-d556-4b51-8431-c04d5cc3deb5" />
 
 # RESULT:
 A digital Butterworth low pass filter satisfying the given constraints was successfully designed using the bilinear transformation method and its frequency response was verified using MATLAB.
