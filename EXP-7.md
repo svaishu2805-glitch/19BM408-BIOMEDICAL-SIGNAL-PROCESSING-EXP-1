@@ -54,7 +54,8 @@ freqz(h,1);
 title('FIR using Rectangular Window');
 ```
 # OUTPUT GRAPH :
-<img width="684" height="483" alt="image" src="https://github.com/user-attachments/assets/59b468b6-26a7-43a9-8072-eeae8bcc0491" />
+<img width="942" height="1600" alt="bspexp7" src="https://github.com/user-attachments/assets/de9105a1-a545-42ea-9fd3-9b6f519321d7" />
+
 
 # RESULT :
 The FIR filter was designed using Rectangular window.
