@@ -52,7 +52,8 @@ title('EEG Frequency Spectrum');
 grid on;
 ```
 # OUTPUT GRAPH :
-<img width="1252" height="822" alt="image" src="https://github.com/user-attachments/assets/d0bc7fbb-1f3b-4d9e-b8a6-a4aa4e282856" />
+<img width="1213" height="1600" alt="bspexp12" src="https://github.com/user-attachments/assets/41f4df50-8e1c-44f7-b16d-f1c267cb7c29" />
+
 
 # RESULT :
 The EEG signal spectrum was successfully obtained using FFT and frequency components were analyzed.
