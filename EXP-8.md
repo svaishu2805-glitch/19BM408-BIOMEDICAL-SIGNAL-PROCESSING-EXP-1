@@ -49,8 +49,9 @@ h = hd.*w;
 freqz(h,1);
 title('FIR using Hamming Window');
 ```
-# OUTPUT GRAPH :
-<img width="678" height="479" alt="image" src="https://github.com/user-attachments/assets/8c623089-4ae9-4460-affc-7fb1d14ef71d" />
+# OUTPUT GRAPH :-7fb1d14ef71d"
+<img width="942" height="1337" alt="bspexp8" src="https://github.com/user-attachments/assets/778fd074-dbaa-4d1d-b6d1-5f86ac4f1802" />
+
 
 # RESULT :
 The FIR filter was designed using Hamming window .
