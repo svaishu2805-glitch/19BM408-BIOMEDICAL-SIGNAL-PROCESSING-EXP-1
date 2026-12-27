@@ -82,7 +82,7 @@ grid on;
 ```
 
 # OUTPUT GRAPH :
-<img width="677" height="478" alt="image" src="https://github.com/user-attachments/assets/b7c3f101-2be4-4df5-aad5-bd768cfe6811" />
+<img width="738" height="1600" alt="bspexp4" src="https://github.com/user-attachments/assets/2a8824c1-2bcc-4d6c-8731-54655d1647ad" />
 
 # RESULT :
 Thus, the Fast Fourier Transform of the given discrete-time signal was successfully computed using the Radix-2 Decimation-in-Frequency (DIF) FFT algorithm in MATLAB.
