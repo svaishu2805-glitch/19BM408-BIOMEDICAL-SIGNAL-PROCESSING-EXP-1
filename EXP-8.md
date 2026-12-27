@@ -50,7 +50,8 @@ freqz(h,1);
 title('FIR using Hamming Window');
 ```
 # OUTPUT GRAPH :-7fb1d14ef71d"
-<img width="942" height="1337" alt="bspexp8" src="https://github.com/user-attachments/assets/778fd074-dbaa-4d1d-b6d1-5f86ac4f1802" />
+<img width="942" height="1414" alt="bspexp9" src="https://github.com/user-attachments/assets/e037b281-1701-49b0-9e42-53fcc277e53c" />
+
 
 
 # RESULT :
