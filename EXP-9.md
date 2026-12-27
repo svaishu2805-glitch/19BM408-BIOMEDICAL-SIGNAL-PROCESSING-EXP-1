@@ -51,7 +51,8 @@ freqz(h,1);
 title('FIR using Hanning Window');
 ```
 # OUTPUT GRAPH :
-<img width="700" height="489" alt="image" src="https://github.com/user-attachments/assets/c829cbff-6e79-4c94-81d9-c90268eee0a4" />
+<img width="942" height="1306" alt="bspexp10" src="https://github.com/user-attachments/assets/18345c18-1b18-4317-a1da-dd52392c43ee" />
+
 
 # RESULT :
 The FIR filter was designed using Hanning window.
